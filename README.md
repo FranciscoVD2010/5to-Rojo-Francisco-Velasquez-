@@ -309,3 +309,14 @@ servoBarrido.write(anguloBarrido);
 }
 
 delay(10); // Pequeña pausa que también ayuda a evitar rebotes del pulsador
+
+—————————————————-
+ACTIVIDAD 20/11/26
+
+https://www.tinkercad.com/things/kWfPCaKVpqa-terrific-rottis-juttuli/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=hBQVhM1el2Ad8F23TsRDy329y6X-vORJ4Nyvz--MiyE
+
+
+
+METAS PARA EL SEGUNDO LAPSO
+-Mejorar mi promedio general en la materia y para ello debo sacar mejores notas en cada evaluación hecha durante el lapso 
+-Tener el GitHub más organizado para que mis evaluaciones se vean más limpias y que se le facilite más al profesor corregir 
